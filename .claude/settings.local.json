@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "Bash(git init *)",
+      "Bash(gh auth *)",
+      "Bash(git add *)"
+    ]
+  }
+}
